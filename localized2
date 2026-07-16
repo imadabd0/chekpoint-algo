@@ -1,0 +1,33 @@
+Algorithme StatistiquesPhrase
+
+Variables
+    C : caractère
+    Longueur, NbMots, NbVoyelles : entier
+
+Début
+    Longueur ← 0
+    NbMots ← 1
+    NbVoyelles ← 0
+
+    Lire(C)
+
+    TantQue C <> '.' Faire
+        Longueur ← Longueur + 1
+
+        Si C = ' ' Alors
+            NbMots ← NbMots + 1
+        FinSi
+
+        Si C='a' OU C='e' OU C='i' OU C='o' OU C='u' OU C='y'
+           OU C='A' OU C='E' OU C='I' OU C='O' OU C='U' OU C='Y' Alors
+            NbVoyelles ← NbVoyelles + 1
+        FinSi
+
+        Lire(C)
+    FinTantQue
+
+    Afficher "Longueur = ", Longueur
+    Afficher "Nombre de mots = ", NbMots
+    Afficher "Nombre de voyelles = ", NbVoyelles
+
+Fin
